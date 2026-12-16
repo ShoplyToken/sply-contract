@@ -1,0 +1,40 @@
+{
+  "compilerVersion": "0.8.30+commit.73712a01",
+  "language": "Solidity",
+  "contract": "src/assets/ERC20Asset.sol:ERC20Asset",
+  "settings": {
+    "viaIR": true,
+    "libraries": {},
+    "optimizer": {
+      "runs": 100000,
+      "enabled": true
+    },
+    "evmVersion": "paris",
+    "remappings": [
+      "@ensdomains/=lib/v4-core/node_modules/@ensdomains/",
+      "@openzeppelin/=lib/v4-core/lib/openzeppelin-contracts/",
+      "@uniswap/permit2/=lib/permit2/",
+      "@uniswap/universal-router/=lib/universal-router/",
+      "@uniswap/v2-core/=lib/universal-router/node_modules/@uniswap/v2-core/",
+      "@uniswap/v3-core/=lib/universal-router/node_modules/@uniswap/v3-core/",
+      "@uniswap/v3-periphery/=lib/universal-router/lib/v3-periphery/",
+      "@uniswap/v4-core/=lib/v4-core/",
+      "@uniswap/v4-periphery/=lib/v4-periphery/",
+      "ds-test/=lib/universal-router/lib/forge-std/lib/ds-test/src/",
+      "erc4626-tests/=lib/openzeppelin-contracts/lib/erc4626-tests/",
+      "forge-gas-snapshot/=lib/permit2/lib/forge-gas-snapshot/src/",
+      "forge-std/=lib/forge-std/src/",
+      "halmos-cheatcodes/=lib/openzeppelin-contracts/lib/halmos-cheatcodes/src/",
+      "hardhat/=lib/v4-core/node_modules/hardhat/",
+      "murky/=lib/murky/",
+      "openzeppelin-contracts/=lib/openzeppelin-contracts/",
+      "permit2/=lib/permit2/",
+      "solady/=lib/solady/src/",
+      "solmate/=lib/universal-router/lib/solmate/",
+      "universal-router/=lib/universal-router/",
+      "v3-periphery/=lib/universal-router/lib/v3-periphery/contracts/",
+      "v4-core/=lib/v4-core/src/",
+      "v4-periphery/=lib/v4-periphery/"
+    ]
+  }
+}
